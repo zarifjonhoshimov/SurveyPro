@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}Контакты SurveyPro{% endblock %}
+
+{% block content %}
+<section class="section container narrow">
+    <p class="tag">Связаться с нами</p>
+    <h1>Расскажите о вашем проекте</h1>
+    <p class="muted">Опишите задачи и мы предложим оптимальную конфигурацию платформы.</p>
+
+    <form method="post" class="form-card">
+        <label>
+            {{ form.name.label }}
+            {{ form.name(placeholder='Ваше имя') }}
+            {% for error in form.name.errors %}<small class="error">{{ error }}</small>{% endfor %}
+        </label>
+
+        <label>
+            {{ form.email.label }}
+            {{ form.email(placeholder='you@company.com') }}
+            {% for error in form.email.errors %}<small class="error">{{ error }}</small>{% endfor %}
+        </label>
+
+        <label>
+            {{ form.message.label }}
+            {{ form.message(placeholder='Кратко опишите цель опросов и желаемый результат.') }}
+            {% for error in form.message.errors %}<small class="error">{{ error }}</small>{% endfor %}
+        </label>
+
+        <button type="submit" class="btn">Отправить запрос</button>
+    </form>
+</section>
+{% endblock %}
