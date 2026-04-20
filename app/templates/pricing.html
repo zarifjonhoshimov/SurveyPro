@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %}Тарифы SurveyPro{% endblock %}
+
+{% block content %}
+<section class="section container">
+    <p class="tag">Тарифные планы</p>
+    <h1>Прозрачная стоимость для команд любого размера</h1>
+    <div class="pricing-grid">
+        <article class="price-card">
+            <h3>Starter</h3>
+            <p class="price">$19<span>/month</span></p>
+            <ul>
+                <li>До 1,000 ответов</li>
+                <li>3 активных проекта</li>
+                <li>Email-поддержка</li>
+            </ul>
+        </article>
+        <article class="price-card highlight">
+            <h3>Growth</h3>
+            <p class="price">$79<span>/month</span></p>
+            <ul>
+                <li>До 25,000 ответов</li>
+                <li>Неограниченные опросы</li>
+                <li>Экспорт и продвинутая аналитика</li>
+            </ul>
+        </article>
+        <article class="price-card">
+            <h3>Enterprise</h3>
+            <p class="price">Custom</p>
+            <ul>
+                <li>SLA и SSO</li>
+                <li>Private cloud / On-prem</li>
+                <li>Выделенный Customer Success</li>
+            </ul>
+        </article>
+    </div>
+</section>
+{% endblock %}

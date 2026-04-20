@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %}SurveyPro — Публичный веб‑сайт опросной платформы{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container hero-grid">
+        <div>
+            <p class="tag">Enterprise-ready survey platform</p>
+            <h1>Профессиональный дизайн и мощная функциональность для онлайн-опросов</h1>
+            <p class="muted">Создавайте брендированные анкеты, собирайте ответы в реальном времени и превращайте данные в решения.</p>
+            <div class="actions">
+                <a class="btn" href="{{ url_for('main.pricing') }}">Выбрать тариф</a>
+                <a class="btn btn-secondary" href="{{ url_for('main.contact') }}">Запросить демо</a>
+            </div>
+            <div class="stats">
+                <div><strong>25K+</strong><span>опросов в месяц</span></div>
+                <div><strong>97%</strong><span>уровень ответа</span></div>
+                <div><strong>150+</strong><span>команд используют</span></div>
+            </div>
+        </div>
+        <div class="card-glass">
+            <h3>Подписка на обновления</h3>
+            <p>Получайте новости о шаблонах, интеграциях и аналитике.</p>
+            <form method="post" action="{{ url_for('main.subscribe') }}" class="subscribe-form">
+                {{ subscribe_form.email(placeholder='name@company.com') }}
+                <button class="btn" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="section container">
+    <h2>Почему SurveyPro</h2>
+    <div class="feature-grid">
+        <article>
+            <h3>Красивые темы</h3>
+            <p>Современные цветовые схемы, адаптивная сетка и аккуратная типографика для любых устройств.</p>
+        </article>
+        <article>
+            <h3>Бизнес-аналитика</h3>
+            <p>Собирайте метрики NPS/CSAT/CES и отслеживайте динамику удовлетворенности в реальном времени.</p>
+        </article>
+        <article>
+            <h3>Безопасность</h3>
+            <p>Ролевая модель доступа и безопасная работа с данными в соответствии с лучшими практиками.</p>
+        </article>
+    </div>
+</section>
+{% endblock %}
